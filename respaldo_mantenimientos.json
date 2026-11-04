@@ -2521,8 +2521,8 @@
   },
   "303168": {
     "realizado": true,
-    "numeroTicket": "6579085",
-    "fechaMantenimiento": "2026-09-18"
+    "numeroTicket": "6610996",
+    "fechaMantenimiento": "2026-10-02"
   },
   "303177": {
     "realizado": true,
@@ -2648,5 +2648,1425 @@
     "realizado": true,
     "numeroTicket": "6591550",
     "fechaMantenimiento": "2026-09-23"
+  },
+  "18943": {
+    "realizado": true,
+    "numeroTicket": "6653848",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "8822": {
+    "realizado": true,
+    "numeroTicket": "6614463",
+    "fechaMantenimiento": "2026-10-05"
+  },
+  "13449": {
+    "realizado": true,
+    "numeroTicket": "6647019",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "8067": {
+    "realizado": true,
+    "numeroTicket": "6665400",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "7164": {
+    "realizado": true,
+    "numeroTicket": "6647062",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "7094": {
+    "realizado": true,
+    "numeroTicket": "6607165",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "7090": {
+    "realizado": true,
+    "numeroTicket": "6616925",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "7192": {
+    "realizado": true,
+    "numeroTicket": "6640854",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "7006": {
+    "realizado": true,
+    "numeroTicket": "6665588",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "7102": {
+    "realizado": true,
+    "numeroTicket": "6603391",
+    "fechaMantenimiento": "2026-09-29"
+  },
+  "7050": {
+    "realizado": true,
+    "numeroTicket": "6646142",
+    "fechaMantenimiento": "2026-10-22"
+  },
+  "8147": {
+    "realizado": true,
+    "numeroTicket": "6601348",
+    "fechaMantenimiento": "2026-09-21"
+  },
+  "8206": {
+    "realizado": true,
+    "numeroTicket": "6653697",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "9047": {
+    "realizado": true,
+    "numeroTicket": "6609634",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "8263": {
+    "realizado": true,
+    "numeroTicket": "6642828",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "9163": {
+    "realizado": true,
+    "numeroTicket": "6621738",
+    "fechaMantenimiento": "2026-10-08"
+  },
+  "9136": {
+    "realizado": true,
+    "numeroTicket": "6640825",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "8377": {
+    "realizado": true,
+    "numeroTicket": "6609760",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "8383": {
+    "realizado": true,
+    "numeroTicket": "6599697",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "9137": {
+    "realizado": true,
+    "numeroTicket": "6640893",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "8470": {
+    "realizado": true,
+    "numeroTicket": "6618810",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "9242": {
+    "realizado": true,
+    "numeroTicket": "6599707",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "44809": {
+    "realizado": true,
+    "numeroTicket": "6643688",
+    "fechaMantenimiento": "2026-09-16"
+  },
+  "7010": {
+    "realizado": true,
+    "numeroTicket": "6651173",
+    "fechaMantenimiento": "2026-10-26"
+  },
+  "8386": {
+    "realizado": true,
+    "numeroTicket": "6604996",
+    "fechaMantenimiento": "2026-09-30"
+  },
+  "7122": {
+    "realizado": true,
+    "numeroTicket": "6651172",
+    "fechaMantenimiento": "2026-10-26"
+  },
+  "18944": {
+    "realizado": true,
+    "numeroTicket": "6640768",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "8503": {
+    "realizado": true,
+    "numeroTicket": "6634769",
+    "fechaMantenimiento": "2026-10-16"
+  },
+  "8825": {
+    "realizado": true,
+    "numeroTicket": "6607214",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "9096": {
+    "realizado": true,
+    "numeroTicket": "6638671",
+    "fechaMantenimiento": "2026-10-19"
+  },
+  "7195": {
+    "realizado": true,
+    "numeroTicket": "6640087",
+    "fechaMantenimiento": "2026-10-19"
+  },
+  "8362": {
+    "realizado": true,
+    "numeroTicket": "6653859",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "7191": {
+    "realizado": true,
+    "numeroTicket": "6677554",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "13522": {
+    "realizado": true,
+    "numeroTicket": "6619663",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "7062": {
+    "realizado": true,
+    "numeroTicket": "6608831",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "9099": {
+    "realizado": true,
+    "numeroTicket": "6647017",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "16811": {
+    "realizado": true,
+    "numeroTicket": "6621730",
+    "fechaMantenimiento": "2026-10-08"
+  },
+  "16921": {
+    "realizado": true,
+    "numeroTicket": "6616990",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "17178": {
+    "realizado": true,
+    "numeroTicket": "6599745",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "17017": {
+    "realizado": true,
+    "numeroTicket": "6661725",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "17019": {
+    "realizado": true,
+    "numeroTicket": "6642773",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "17131": {
+    "realizado": true,
+    "numeroTicket": "6682112",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "17127": {
+    "realizado": true,
+    "numeroTicket": "6599883",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "17071": {
+    "realizado": true,
+    "numeroTicket": "6609605",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "17274": {
+    "realizado": true,
+    "numeroTicket": "6646898",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "17370": {
+    "realizado": true,
+    "numeroTicket": "6599763",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "7160": {
+    "realizado": true,
+    "numeroTicket": "6647066",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "8198": {
+    "realizado": true,
+    "numeroTicket": "6607479",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "17376": {
+    "realizado": true,
+    "numeroTicket": "6661717",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "9097": {
+    "realizado": true,
+    "numeroTicket": "6647063",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "7018": {
+    "realizado": true,
+    "numeroTicket": "6599769",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "17377": {
+    "realizado": true,
+    "numeroTicket": "6610126",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "7119": {
+    "realizado": true,
+    "numeroTicket": "6614464",
+    "fechaMantenimiento": "2026-10-05"
+  },
+  "19108": {
+    "realizado": true,
+    "numeroTicket": "6599702",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "20191": {
+    "realizado": true,
+    "numeroTicket": "6616907",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "9111": {
+    "realizado": true,
+    "numeroTicket": "6625670",
+    "fechaMantenimiento": "2026-10-10"
+  },
+  "20558": {
+    "realizado": true,
+    "numeroTicket": "6609609",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "20488": {
+    "realizado": true,
+    "numeroTicket": "6653778",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "20931": {
+    "realizado": true,
+    "numeroTicket": "6653735",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "21973": {
+    "realizado": true,
+    "numeroTicket": "6614459",
+    "fechaMantenimiento": "2026-10-05"
+  },
+  "21895": {
+    "realizado": true,
+    "numeroTicket": "6642906",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "23751": {
+    "realizado": true,
+    "numeroTicket": "6602652",
+    "fechaMantenimiento": "2026-09-29"
+  },
+  "23609": {
+    "realizado": true,
+    "numeroTicket": "6640767",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "21994": {
+    "realizado": true,
+    "numeroTicket": "6677787",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "23994": {
+    "realizado": true,
+    "numeroTicket": "6599886",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "23997": {
+    "realizado": true,
+    "numeroTicket": "6601373",
+    "fechaMantenimiento": "2026-09-08"
+  },
+  "39526": {
+    "realizado": true,
+    "numeroTicket": "6642833",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "24051": {
+    "realizado": true,
+    "numeroTicket": "6647070",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "24052": {
+    "realizado": true,
+    "numeroTicket": "6647077",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "39539": {
+    "realizado": true,
+    "numeroTicket": "6677133",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "24053": {
+    "realizado": true,
+    "numeroTicket": "6640853",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "23995": {
+    "realizado": true,
+    "numeroTicket": "6677413",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "39653": {
+    "realizado": true,
+    "numeroTicket": "6616910",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "39498": {
+    "realizado": true,
+    "numeroTicket": "6607091",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "39817": {
+    "realizado": true,
+    "numeroTicket": "6617214",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "40101": {
+    "realizado": true,
+    "numeroTicket": "6682992",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "40054": {
+    "realizado": true,
+    "numeroTicket": "6642902",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "40215": {
+    "realizado": true,
+    "numeroTicket": "6607206",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "40104": {
+    "realizado": true,
+    "numeroTicket": "6640816",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "40339": {
+    "realizado": true,
+    "numeroTicket": "6638670",
+    "fechaMantenimiento": "2026-10-19"
+  },
+  "40332": {
+    "realizado": true,
+    "numeroTicket": "6603374",
+    "fechaMantenimiento": "2026-09-29"
+  },
+  "40331": {
+    "realizado": true,
+    "numeroTicket": "6617326",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "40219": {
+    "realizado": true,
+    "numeroTicket": "6619655",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "40373": {
+    "realizado": true,
+    "numeroTicket": "6647020",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "40511": {
+    "realizado": true,
+    "numeroTicket": "6616915",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "40512": {
+    "realizado": true,
+    "numeroTicket": "6600136",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "40491": {
+    "realizado": true,
+    "numeroTicket": "6649011",
+    "fechaMantenimiento": "2026-10-24"
+  },
+  "40640": {
+    "realizado": true,
+    "numeroTicket": "6642102",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "40375": {
+    "realizado": true,
+    "numeroTicket": "6665582",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "40651": {
+    "realizado": true,
+    "numeroTicket": "6619670",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "40729": {
+    "realizado": true,
+    "numeroTicket": "6640870",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "41098": {
+    "realizado": true,
+    "numeroTicket": "6665454",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "41094": {
+    "realizado": true,
+    "numeroTicket": "6633154",
+    "fechaMantenimiento": "2026-10-15"
+  },
+  "41095": {
+    "realizado": true,
+    "numeroTicket": "6599773",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "42511": {
+    "realizado": true,
+    "numeroTicket": "6647092",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "41063": {
+    "realizado": true,
+    "numeroTicket": "6677555",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "41089": {
+    "realizado": true,
+    "numeroTicket": "6647055",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "42470": {
+    "realizado": true,
+    "numeroTicket": "6599778",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "41134": {
+    "realizado": true,
+    "numeroTicket": "6642774",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "41131": {
+    "realizado": true,
+    "numeroTicket": "6609604",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "42479": {
+    "realizado": true,
+    "numeroTicket": "6640852",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "42455": {
+    "realizado": true,
+    "numeroTicket": "6628605",
+    "fechaMantenimiento": "2026-10-13"
+  },
+  "42564": {
+    "realizado": true,
+    "numeroTicket": "6642910",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "43317": {
+    "realizado": true,
+    "numeroTicket": "6649016",
+    "fechaMantenimiento": "2026-10-24"
+  },
+  "42622": {
+    "realizado": true,
+    "numeroTicket": "6640820",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "43354": {
+    "realizado": true,
+    "numeroTicket": "6677588",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "43481": {
+    "realizado": true,
+    "numeroTicket": "6677343",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "43540": {
+    "realizado": true,
+    "numeroTicket": "6646899",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "43427": {
+    "realizado": true,
+    "numeroTicket": "6641463",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "43517": {
+    "realizado": true,
+    "numeroTicket": "6682092",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "43634": {
+    "realizado": true,
+    "numeroTicket": "6653746",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "43674": {
+    "realizado": true,
+    "numeroTicket": "6621735",
+    "fechaMantenimiento": "2026-10-08"
+  },
+  "43687": {
+    "realizado": true,
+    "numeroTicket": "6677327",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "43701": {
+    "realizado": true,
+    "numeroTicket": "6608813",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "43746": {
+    "realizado": true,
+    "numeroTicket": "6642857",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "8187": {
+    "realizado": true,
+    "numeroTicket": "6647061",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "43655": {
+    "realizado": true,
+    "numeroTicket": "6651171",
+    "fechaMantenimiento": "2026-10-26"
+  },
+  "43773": {
+    "realizado": true,
+    "numeroTicket": "6677355",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "43633": {
+    "realizado": true,
+    "numeroTicket": "6646886",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "20601": {
+    "realizado": true,
+    "numeroTicket": "6677310",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "43935": {
+    "realizado": true,
+    "numeroTicket": "6644032",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "44228": {
+    "realizado": true,
+    "numeroTicket": "6619661",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "44356": {
+    "realizado": true,
+    "numeroTicket": "6667350",
+    "fechaMantenimiento": "2026-10-30"
+  },
+  "44262": {
+    "realizado": true,
+    "numeroTicket": "6607480",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "44517": {
+    "realizado": true,
+    "numeroTicket": "6640875",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "44365": {
+    "realizado": true,
+    "numeroTicket": "6605015",
+    "fechaMantenimiento": "2026-09-30"
+  },
+  "44677": {
+    "realizado": true,
+    "numeroTicket": "6677368",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "44638": {
+    "realizado": true,
+    "numeroTicket": "6605014",
+    "fechaMantenimiento": "2026-09-30"
+  },
+  "44640": {
+    "realizado": true,
+    "numeroTicket": "6605007",
+    "fechaMantenimiento": "2026-09-30"
+  },
+  "44800": {
+    "realizado": true,
+    "numeroTicket": "6651176",
+    "fechaMantenimiento": "2026-10-26"
+  },
+  "44847": {
+    "realizado": true,
+    "numeroTicket": "6614471",
+    "fechaMantenimiento": "2026-10-05"
+  },
+  "44848": {
+    "realizado": true,
+    "numeroTicket": "6609611",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "44890": {
+    "realizado": true,
+    "numeroTicket": "6642103",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "44966": {
+    "realizado": true,
+    "numeroTicket": "6607213",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "44943": {
+    "realizado": true,
+    "numeroTicket": "6609655",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "45108": {
+    "realizado": true,
+    "numeroTicket": "6667387",
+    "fechaMantenimiento": "2026-10-30"
+  },
+  "45210": {
+    "realizado": true,
+    "numeroTicket": "6640866",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "45209": {
+    "realizado": true,
+    "numeroTicket": "6607474",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "45253": {
+    "realizado": true,
+    "numeroTicket": "6665378",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "45110": {
+    "realizado": true,
+    "numeroTicket": "6649033",
+    "fechaMantenimiento": "2026-10-24"
+  },
+  "45138": {
+    "realizado": true,
+    "numeroTicket": "6653737",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "45322": {
+    "realizado": true,
+    "numeroTicket": "6599782",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "45445": {
+    "realizado": true,
+    "numeroTicket": "6610132",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "45305": {
+    "realizado": true,
+    "numeroTicket": "6599874",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "45189": {
+    "realizado": true,
+    "numeroTicket": "6602416",
+    "fechaMantenimiento": "2026-09-29"
+  },
+  "45485": {
+    "realizado": true,
+    "numeroTicket": "6683886",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "45423": {
+    "realizado": true,
+    "numeroTicket": "6646147",
+    "fechaMantenimiento": "2026-10-22"
+  },
+  "45456": {
+    "realizado": true,
+    "numeroTicket": "6608809",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "46216": {
+    "realizado": true,
+    "numeroTicket": "6677596",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "46260": {
+    "realizado": true,
+    "numeroTicket": "6667386",
+    "fechaMantenimiento": "2026-10-30"
+  },
+  "45387": {
+    "realizado": true,
+    "numeroTicket": "6592238",
+    "fechaMantenimiento": "2026-09-25"
+  },
+  "46283": {
+    "realizado": true,
+    "numeroTicket": "6682104",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "46376": {
+    "realizado": true,
+    "numeroTicket": "6642110",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "46805": {
+    "realizado": true,
+    "numeroTicket": "6680268",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "46964": {
+    "realizado": true,
+    "numeroTicket": "6653738",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "46851": {
+    "realizado": true,
+    "numeroTicket": "6607494",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "46970": {
+    "realizado": true,
+    "numeroTicket": "6677356",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "47383": {
+    "realizado": true,
+    "numeroTicket": "6677570",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "47057": {
+    "realizado": true,
+    "numeroTicket": "6677605",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "47181": {
+    "realizado": true,
+    "numeroTicket": "6628595",
+    "fechaMantenimiento": "2026-10-13"
+  },
+  "47345": {
+    "realizado": true,
+    "numeroTicket": "6665554",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "47341": {
+    "realizado": true,
+    "numeroTicket": "6607201",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "47553": {
+    "realizado": true,
+    "numeroTicket": "6683894",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "47626": {
+    "realizado": true,
+    "numeroTicket": "6667332",
+    "fechaMantenimiento": "2026-10-30"
+  },
+  "47623": {
+    "realizado": true,
+    "numeroTicket": "6633162",
+    "fechaMantenimiento": "2026-10-15"
+  },
+  "47622": {
+    "realizado": true,
+    "numeroTicket": "6619654",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "47735": {
+    "realizado": true,
+    "numeroTicket": "6608573",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "47851": {
+    "realizado": true,
+    "numeroTicket": "6665335",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "47949": {
+    "realizado": true,
+    "numeroTicket": "6677470",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "47950": {
+    "realizado": true,
+    "numeroTicket": "6600148",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "47916": {
+    "realizado": true,
+    "numeroTicket": "6616918",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "47932": {
+    "realizado": true,
+    "numeroTicket": "6683014",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "47934": {
+    "realizado": true,
+    "numeroTicket": "6646903",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "47952": {
+    "realizado": true,
+    "numeroTicket": "6628591",
+    "fechaMantenimiento": "2026-10-13"
+  },
+  "45216": {
+    "realizado": true,
+    "numeroTicket": "6617648",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "250003": {
+    "realizado": true,
+    "numeroTicket": "6609663",
+    "fechaMantenimiento": "2026-10-02"
+  },
+  "250072": {
+    "realizado": true,
+    "numeroTicket": "6653733",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "250046": {
+    "realizado": true,
+    "numeroTicket": "6619525",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "250282": {
+    "realizado": true,
+    "numeroTicket": "6642106",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "250311": {
+    "realizado": true,
+    "numeroTicket": "6677484",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "250318": {
+    "realizado": true,
+    "numeroTicket": "6677457",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "250398": {
+    "realizado": true,
+    "numeroTicket": "6665393",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "250411": {
+    "realizado": true,
+    "numeroTicket": "6599879",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "250477": {
+    "realizado": true,
+    "numeroTicket": "6683879",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "250479": {
+    "realizado": true,
+    "numeroTicket": "6628586",
+    "fechaMantenimiento": "2026-10-13"
+  },
+  "300053": {
+    "realizado": true,
+    "numeroTicket": "6683003",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "300084": {
+    "realizado": true,
+    "numeroTicket": "6642119",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "300100": {
+    "realizado": true,
+    "numeroTicket": "6616975",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "300119": {
+    "realizado": true,
+    "numeroTicket": "6607488",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "300051": {
+    "realizado": true,
+    "numeroTicket": "6603390",
+    "fechaMantenimiento": "2026-09-29"
+  },
+  "300110": {
+    "realizado": true,
+    "numeroTicket": "6607198",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "300107": {
+    "realizado": true,
+    "numeroTicket": "6677517",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "300165": {
+    "realizado": true,
+    "numeroTicket": "6640861",
+    "fechaMantenimiento": "2026-10-20"
+  },
+  "300166": {
+    "realizado": true,
+    "numeroTicket": "6619526",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "300213": {
+    "realizado": true,
+    "numeroTicket": "6621737",
+    "fechaMantenimiento": "2026-10-08"
+  },
+  "300291": {
+    "realizado": true,
+    "numeroTicket": "6625669",
+    "fechaMantenimiento": "2026-10-10"
+  },
+  "300640": {
+    "realizado": true,
+    "numeroTicket": "6608820",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "300635": {
+    "realizado": true,
+    "numeroTicket": "6621728",
+    "fechaMantenimiento": "2026-10-08"
+  },
+  "300744": {
+    "realizado": true,
+    "numeroTicket": "6677414",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "300808": {
+    "realizado": true,
+    "numeroTicket": "6633161",
+    "fechaMantenimiento": "2026-10-15"
+  },
+  "300809": {
+    "realizado": true,
+    "numeroTicket": "6631050",
+    "fechaMantenimiento": "2026-10-14"
+  },
+  "300810": {
+    "realizado": true,
+    "numeroTicket": "6642769",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "300851": {
+    "realizado": true,
+    "numeroTicket": "6666628",
+    "fechaMantenimiento": "2026-10-30"
+  },
+  "300875": {
+    "realizado": true,
+    "numeroTicket": "6622024",
+    "fechaMantenimiento": "2026-10-08"
+  },
+  "300893": {
+    "realizado": true,
+    "numeroTicket": "6633156",
+    "fechaMantenimiento": "2026-10-15"
+  },
+  "300968": {
+    "realizado": true,
+    "numeroTicket": "6653732",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "300985": {
+    "realizado": true,
+    "numeroTicket": "6622023",
+    "fechaMantenimiento": "2026-10-08"
+  },
+  "301065": {
+    "realizado": true,
+    "numeroTicket": "6601371",
+    "fechaMantenimiento": "2026-09-08"
+  },
+  "301064": {
+    "realizado": true,
+    "numeroTicket": "6665409",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "301084": {
+    "realizado": true,
+    "numeroTicket": "6619932",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "301091": {
+    "realizado": true,
+    "numeroTicket": "6600697",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "301233": {
+    "realizado": true,
+    "numeroTicket": "6607873",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "301252": {
+    "realizado": true,
+    "numeroTicket": "6608826",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "301254": {
+    "realizado": true,
+    "numeroTicket": "6617347",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "301453": {
+    "realizado": true,
+    "numeroTicket": "6616917",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "301459": {
+    "realizado": true,
+    "numeroTicket": "6619664",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "301537": {
+    "realizado": true,
+    "numeroTicket": "6646901",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "301551": {
+    "realizado": true,
+    "numeroTicket": "6633171",
+    "fechaMantenimiento": "2026-10-15"
+  },
+  "301547": {
+    "realizado": true,
+    "numeroTicket": "6619520",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "301639": {
+    "realizado": true,
+    "numeroTicket": "6666629",
+    "fechaMantenimiento": "2026-10-30"
+  },
+  "302165": {
+    "realizado": true,
+    "numeroTicket": "6642772",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "302167": {
+    "realizado": true,
+    "numeroTicket": "6683002",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "302261": {
+    "realizado": true,
+    "numeroTicket": "6682098",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "302321": {
+    "realizado": true,
+    "numeroTicket": "6633165",
+    "fechaMantenimiento": "2026-10-15"
+  },
+  "302483": {
+    "realizado": true,
+    "numeroTicket": "6646920",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "302486": {
+    "realizado": true,
+    "numeroTicket": "6599944",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "302508": {
+    "realizado": true,
+    "numeroTicket": "6623570",
+    "fechaMantenimiento": "2026-10-09"
+  },
+  "302587": {
+    "realizado": true,
+    "numeroTicket": "6642775",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "302586": {
+    "realizado": true,
+    "numeroTicket": "6646914",
+    "fechaMantenimiento": "2026-10-23"
+  },
+  "302620": {
+    "realizado": true,
+    "numeroTicket": "6682099",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "302628": {
+    "realizado": true,
+    "numeroTicket": "6600140",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "302632": {
+    "realizado": true,
+    "numeroTicket": "6608822",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "302630": {
+    "realizado": true,
+    "numeroTicket": "6682920",
+    "fechaMantenimiento": "2026-11-04"
+  },
+  "302654": {
+    "realizado": true,
+    "numeroTicket": "6619504",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "302684": {
+    "realizado": true,
+    "numeroTicket": "6602438",
+    "fechaMantenimiento": "2026-09-29"
+  },
+  "302683": {
+    "realizado": true,
+    "numeroTicket": "6665553",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "302712": {
+    "realizado": true,
+    "numeroTicket": "6628622",
+    "fechaMantenimiento": "2026-10-13"
+  },
+  "302510": {
+    "realizado": true,
+    "numeroTicket": "6619511",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "302858": {
+    "realizado": true,
+    "numeroTicket": "6619524",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "302658": {
+    "realizado": true,
+    "numeroTicket": "6608824",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "302751": {
+    "realizado": true,
+    "numeroTicket": "6642779",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "302859": {
+    "realizado": true,
+    "numeroTicket": "6607208",
+    "fechaMantenimiento": "2026-10-01"
+  },
+  "302659": {
+    "realizado": true,
+    "numeroTicket": "6603377",
+    "fechaMantenimiento": "2026-09-29"
+  },
+  "302987": {
+    "realizado": true,
+    "numeroTicket": "6642766",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "303034": {
+    "realizado": true,
+    "numeroTicket": "6665365",
+    "fechaMantenimiento": "2026-10-29"
+  },
+  "303016": {
+    "realizado": true,
+    "numeroTicket": "6628585",
+    "fechaMantenimiento": "2026-10-13"
+  },
+  "303069": {
+    "realizado": true,
+    "numeroTicket": "6677468",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "303102": {
+    "realizado": true,
+    "numeroTicket": "6603370",
+    "fechaMantenimiento": "2026-09-29"
+  },
+  "303103": {
+    "realizado": true,
+    "numeroTicket": "6603386",
+    "fechaMantenimiento": "2026-09-29"
+  },
+  "303169": {
+    "realizado": true,
+    "numeroTicket": "6642887",
+    "fechaMantenimiento": "2026-10-21"
+  },
+  "303175": {
+    "realizado": true,
+    "numeroTicket": "6653741",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "303176": {
+    "realizado": true,
+    "numeroTicket": "6633168",
+    "fechaMantenimiento": "2026-10-15"
+  },
+  "303220": {
+    "realizado": true,
+    "numeroTicket": "6628611",
+    "fechaMantenimiento": "2026-10-13"
+  },
+  "303403": {
+    "realizado": true,
+    "numeroTicket": "6619519",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "303462": {
+    "realizado": true,
+    "numeroTicket": "6623569",
+    "fechaMantenimiento": "2026-10-09"
+  },
+  "303464": {
+    "realizado": true,
+    "numeroTicket": "6616979",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "303468": {
+    "realizado": true,
+    "numeroTicket": "6633172",
+    "fechaMantenimiento": "2026-10-15"
+  },
+  "303469": {
+    "realizado": true,
+    "numeroTicket": "6633173",
+    "fechaMantenimiento": "2026-10-15"
+  },
+  "303482": {
+    "realizado": true,
+    "numeroTicket": "6617342",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "303507": {
+    "realizado": true,
+    "numeroTicket": "6643918",
+    "fechaMantenimiento": "2026-07-23"
+  },
+  "303555": {
+    "realizado": true,
+    "numeroTicket": "6598020",
+    "fechaMantenimiento": "2026-09-26"
+  },
+  "303558": {
+    "realizado": true,
+    "numeroTicket": "6653731",
+    "fechaMantenimiento": "2026-10-27"
+  },
+  "303575": {
+    "realizado": true,
+    "numeroTicket": "6618236",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "303582": {
+    "realizado": true,
+    "numeroTicket": "6600130",
+    "fechaMantenimiento": "2026-09-28"
+  },
+  "303579": {
+    "realizado": true,
+    "numeroTicket": "6635731",
+    "fechaMantenimiento": "2026-10-16"
+  },
+  "303580": {
+    "realizado": true,
+    "numeroTicket": "6677344",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "303576": {
+    "realizado": true,
+    "numeroTicket": "6629746",
+    "fechaMantenimiento": "2026-10-13"
+  },
+  "303601": {
+    "realizado": true,
+    "numeroTicket": "6623529",
+    "fechaMantenimiento": "2026-10-09"
+  },
+  "303600": {
+    "realizado": true,
+    "numeroTicket": "6623567",
+    "fechaMantenimiento": "2026-10-09"
+  },
+  "303628": {
+    "realizado": true,
+    "numeroTicket": "6635734",
+    "fechaMantenimiento": "2026-10-16"
+  },
+  "303631": {
+    "realizado": true,
+    "numeroTicket": "6617865",
+    "fechaMantenimiento": "2026-10-06"
+  },
+  "303632": {
+    "realizado": true,
+    "numeroTicket": "6622017",
+    "fechaMantenimiento": "2026-10-08"
+  },
+  "303633": {
+    "realizado": true,
+    "numeroTicket": "6619942",
+    "fechaMantenimiento": "2026-10-07"
+  },
+  "303672": {
+    "realizado": true,
+    "numeroTicket": "6635026",
+    "fechaMantenimiento": "2026-10-16"
+  },
+  "303673": {
+    "realizado": true,
+    "numeroTicket": "6677208",
+    "fechaMantenimiento": "2026-10-31"
+  },
+  "303674": {
+    "realizado": true,
+    "numeroTicket": "6634830",
+    "fechaMantenimiento": "2026-10-16"
+  },
+  "303678": {
+    "realizado": true,
+    "numeroTicket": "6646144",
+    "fechaMantenimiento": "2026-10-22"
+  },
+  "303679": {
+    "realizado": true,
+    "numeroTicket": "6646082",
+    "fechaMantenimiento": "2026-10-22"
+  },
+  "303690": {
+    "realizado": true,
+    "numeroTicket": "6646131",
+    "fechaMantenimiento": "2026-10-22"
+  },
+  "303691": {
+    "realizado": true,
+    "numeroTicket": "6646148",
+    "fechaMantenimiento": "2026-10-22"
+  },
+  "303692": {
+    "realizado": true,
+    "numeroTicket": "6658717",
+    "fechaMantenimiento": "2026-10-28"
+  },
+  "303694": {
+    "realizado": true,
+    "numeroTicket": "6652566",
+    "fechaMantenimiento": "2026-10-26"
+  },
+  "303725": {
+    "realizado": true,
+    "numeroTicket": "6678350",
+    "fechaMantenimiento": "2026-11-03"
+  },
+  "303729": {
+    "realizado": true,
+    "numeroTicket": "6682246",
+    "fechaMantenimiento": "2026-11-04"
   }
 }
